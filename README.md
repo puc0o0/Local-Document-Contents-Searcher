@@ -1,6 +1,7 @@
 # Local-Document-Contents-Searcher
 
 DocumentSearch is a local document search app for Windows 11 x64 with an English interface. It indexes PDF, Markdown, TXT, HWP 5.0, HWPX, DOCX, XLSX, XLS, and PPTX files. It supports English and Korean text, exact and similar matches, file type filters, incremental indexing, and PDF-to-Markdown conversion.
+#You can also make an executable file using pyinstaller and use it.
 
 ## First-time setup
 1. Install the standard **Python 3.14 x64** runtime with Tcl/Tk from the [official Python downloads for Windows](https://www.python.org/downloads/windows/). An existing standard Python 3.12 x64 installation with Tcl/Tk also works. If your installer offers **Add Python to PATH**, enable it.
