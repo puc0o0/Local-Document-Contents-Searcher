@@ -1,0 +1,17 @@
+Third-party software
+
+Install Python separately from the Python Software Foundation.
+https://www.python.org/downloads/windows/
+
+The setup script installs the packages listed in requirements.txt and their
+dependencies. The installed packages carry their applicable license and
+attribution files. Published release files and source links are available
+through the package pages on PyPI.
+
+PyMuPDF and PyMuPDF4LLM are published by Artifex. PyMuPDF Layout may be
+installed as a dependency. See the upstream releases and licensing details.
+https://pypi.org/project/PyMuPDF/2.2/
+https://github.com/pymupdf/PyMuPDF/releases/tag/2.2
+https://pypi.org/project/pymupdf4llm/2.2/
+https://pypi.org/project/pymupdf-layout/2.2/
+https://www.gnu.org/licenses/agpl-3.0.html
